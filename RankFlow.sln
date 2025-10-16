@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RankFlow", "RankFlow.csproj", "{AAC98589-E327-4530-B35C-4A0A610DA4C4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RankFlow.Tests", "..\RankFlow.Tests\RankFlow.Tests.csproj", "{3C16223F-759B-44CD-86AD-C7FC7086A87C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AAC98589-E327-4530-B35C-4A0A610DA4C4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AAC98589-E327-4530-B35C-4A0A610DA4C4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AAC98589-E327-4530-B35C-4A0A610DA4C4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AAC98589-E327-4530-B35C-4A0A610DA4C4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3C16223F-759B-44CD-86AD-C7FC7086A87C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3C16223F-759B-44CD-86AD-C7FC7086A87C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3C16223F-759B-44CD-86AD-C7FC7086A87C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3C16223F-759B-44CD-86AD-C7FC7086A87C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {97D90B7D-08D4-484C-87E4-D193A0FE6233}
+	EndGlobalSection
+EndGlobal
